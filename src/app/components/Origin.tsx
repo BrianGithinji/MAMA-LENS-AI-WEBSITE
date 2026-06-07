@@ -3,6 +3,7 @@ import brendaImg from "../../../Brenda.jpg";
 import yassirImg from "../../../Yassir.jpg";
 import dancanImg from "../../../Dancan.jpg";
 import maureenImg from "../../../Maureen.jpg";
+import ririImg from "../../../riri.jpeg";
 
 const founders = [
   { name: "Brian Githinji", img: brianImg },
@@ -10,6 +11,7 @@ const founders = [
   { name: "Yassir Haruna", img: yassirImg },
   { name: "Dancan Odhiambo", img: dancanImg },
   { name: "Maureen Wanjiku", img: maureenImg },
+  { name: "Emmanuel Riri", img: ririImg },
 ];
 
 export function Origin() {
